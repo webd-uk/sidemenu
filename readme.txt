@@ -3,9 +3,9 @@ Contributors: domainsupport
 Donate link: https://webd.uk/product/sidemenu-block-upgrade/
 Tags: side menu, sliding menu, off canvas menu, mobile menu, sidebar menu
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 2.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,9 @@ Yes. Widget sidebar and menu location support remain available through the class
 
 == Changelog ==
 
+= 2.0.1 =
+* Preparing for WordPress v7.2
+
 = 2.0 =
 * Added a block-first SideMenu workflow with reusable SideMenu content.
 * Added SideMenu content management and default content selection for the block editor.
@@ -124,5 +127,5 @@ Yes. Widget sidebar and menu location support remain available through the class
 
 == Upgrade Notice ==
 
-= 2.0 =
-SideMenu now requires WordPress 6.2 or later and introduces the new block-first SideMenu workflow while preserving detected classic usage.
+= 2.0.1 =
+Preparing for WordPress v7.2

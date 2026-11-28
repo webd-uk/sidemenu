@@ -1,7 +1,7 @@
 <?php
 /*
  * Plugin Name: SideMenu
- * Version: 2.0
+ * Version: 2.0.1
  * Plugin URI: https://webd.uk/product/sidemenu-block-upgrade/
  * Description: Adds a customizable sliding side menu to your WordPress site.
  * Author: Webd Ltd
@@ -21,7 +21,7 @@ if (!class_exists('sidemenu_block_class')) {
 
     class sidemenu_block_class {
 
-        const VERSION = '2.0';
+        const VERSION = '2.0.1';
 
         // Plugin storage identifiers.
         const CLASSIC_USAGE_OPTION = 'sidemenu_classic_usage_detected';
